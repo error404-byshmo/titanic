@@ -9,6 +9,7 @@ st.title("Voce sobreviveria no titanic?")
 
 st.sidebar.header("Faça suas escolhas")
 classe = st.sidebar.selectbox(label="Qual a sua classe?", options=[1, 2, 3])
+st.info("Classe 1 = Econômica, Classe 2 = Premium, Classe 3 = Executiva")
 sexo = st.sidebar.radio("Sexo", ["Masculino", "Feminino"])
 sexo = 0 if sexo == "Masculino" else 1
 idade = st.sidebar.slider("Idade", 1, 80, 30)
